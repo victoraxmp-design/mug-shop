@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a86ff"/>
+      <stop offset="100%" stop-color="#1a5fc7"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#333"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a2a2a"/>
+      <stop offset="50%" stop-color="#444"/>
+      <stop offset="100%" stop-color="#2a2a2a"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="350" rx="80" ry="12" fill="rgba(0,0,0,0.1)"/>
+  <!-- Lid dome -->
+  <path d="M140 145 Q140 120 160 112 L240 112 Q260 120 260 145 Z" fill="url(#lid)" filter="url(#shadow)"/>
+  <ellipse cx="200" cy="145" rx="60" ry="10" fill="none" stroke="#222" stroke-width="1"/>
+  <!-- Lid top button -->
+  <ellipse cx="200" cy="115" rx="18" ry="5" fill="#444" stroke="#333" stroke-width="1"/>
+  <!-- Drinking spout -->
+  <path d="M230 115 Q245 108 248 118" fill="#444" stroke="#333" stroke-width="1"/>
+  <!-- Body -->
+  <path d="M140 145 L140 310 Q140 335 160 340 L240 340 Q260 335 260 310 L260 145 Z" fill="url(#body)" filter="url(#shadow)"/>
+  <!-- Grip band -->
+  <rect x="140" y="220" width="120" height="30" rx="3" fill="url(#band)" opacity="0.5"/>
+  <!-- Text -->
+  <text x="200" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#fff" font-weight="bold">Mug</text>
+  <text x="200" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#cce">Viajero</text>
+</svg>

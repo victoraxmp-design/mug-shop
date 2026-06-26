@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="xl-body2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d2d2d"/>
+      <stop offset="50%" stop-color="#3a3a3a"/>
+      <stop offset="100%" stop-color="#222"/>
+    </linearGradient>
+    <linearGradient id="xl-rim2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#444"/>
+      <stop offset="100%" stop-color="#333"/>
+    </linearGradient>
+    <filter id="shadow-xl2" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="3" dy="5" stdDeviation="7" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="350" rx="120" ry="17" fill="rgba(0,0,0,0.12)"/>
+  <!-- Taller XL mug -->
+  <path d="M100 140 Q95 135 95 120 L95 310 Q95 345 140 352 L260 352 Q305 345 305 310 L305 120 Q305 135 300 140 Z"
+        fill="url(#xl-body2)" stroke="#555" stroke-width="1.5" filter="url(#shadow-xl2)"/>
+  <ellipse cx="200" cy="120" rx="105" ry="22" fill="url(#xl-rim2)"/>
+  <ellipse cx="200" cy="120" rx="105" ry="22" fill="none" stroke="#555" stroke-width="1.5"/>
+  <ellipse cx="200" cy="120" rx="85" ry="16" fill="#2a2a2a" opacity="0.5"/>
+  <!-- Handle -->
+  <path d="M305 195 Q370 195 370 255 Q370 315 305 315"
+        fill="none" stroke="#555" stroke-width="2"/>
+  <path d="M305 195 Q345 195 347 255 Q347 315 305 315"
+        fill="#2d2d2d" stroke="#555" stroke-width="1.5"/>
+  <!-- Text band -->
+  <rect x="120" y="260" width="160" height="40" rx="5" fill="rgba(255,255,255,0.06)"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#ccc" font-weight="bold">Mug XL</text>
+  <!-- Coffee/tea line -->
+  <path d="M105 200 Q200 210 295 200" stroke="rgba(255,255,255,0.06)" stroke-width="1" fill="none"/>
+  <path d="M105 210 Q200 220 295 210" stroke="rgba(255,255,255,0.04)" stroke-width="1" fill="none"/>
+</svg>

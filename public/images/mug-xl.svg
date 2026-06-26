@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="xl-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f0f0"/>
+      <stop offset="50%" stop-color="#fafafa"/>
+      <stop offset="100%" stop-color="#e0e0e0"/>
+    </linearGradient>
+    <linearGradient id="xl-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8e8e8"/>
+      <stop offset="100%" stop-color="#d0d0d0"/>
+    </linearGradient>
+    <filter id="shadow-xl" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="3" dy="5" stdDeviation="7" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="350" rx="120" ry="17" fill="rgba(0,0,0,0.1)"/>
+  <!-- Large mug body (wider) -->
+  <path d="M100 170 Q95 165 95 150 L95 300 Q95 335 140 345 L260 345 Q305 335 305 300 L305 150 Q305 165 300 170 Z"
+        fill="url(#xl-body)" stroke="#ccc" stroke-width="1.5" filter="url(#shadow-xl)"/>
+  <!-- Wide rim -->
+  <ellipse cx="200" cy="150" rx="105" ry="22" fill="url(#xl-rim)"/>
+  <ellipse cx="200" cy="150" rx="105" ry="22" fill="none" stroke="#ccc" stroke-width="1.5"/>
+  <!-- Inner rim -->
+  <ellipse cx="200" cy="150" rx="85" ry="16" fill="#ddd" opacity="0.3"/>
+  <!-- Handle (larger) -->
+  <path d="M305 200 Q370 200 370 260 Q370 320 305 320"
+        fill="none" stroke="#ccc" stroke-width="2"/>
+  <path d="M305 200 Q345 200 347 260 Q347 320 305 320"
+        fill="url(#xl-body)" stroke="#ccc" stroke-width="1.5"/>
+  <!-- XL badge -->
+  <rect x="180" y="255" width="40" height="22" rx="11" fill="#e63946" opacity="0.85"/>
+  <text x="200" y="271" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff" font-weight="bold">XL</text>
+  <!-- Text -->
+  <text x="200" y="245" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#444" font-weight="bold">Mug</text>
+</svg>

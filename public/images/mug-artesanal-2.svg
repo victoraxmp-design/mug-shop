@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="art-body2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8fbc8f"/>
+      <stop offset="50%" stop-color="#7aad7a"/>
+      <stop offset="100%" stop-color="#6b9e6b"/>
+    </linearGradient>
+    <pattern id="texture2" patternUnits="userSpaceOnUse" width="5" height="5">
+      <rect width="5" height="5" fill="transparent"/>
+      <circle cx="2" cy="2" r="0.4" fill="rgba(0,0,0,0.06)"/>
+      <circle cx="4" cy="1" r="0.3" fill="rgba(255,255,255,0.07)"/>
+    </pattern>
+    <filter id="shadow-art2" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="3" dy="5" stdDeviation="7" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="345" rx="90" ry="14" fill="rgba(0,0,0,0.1)"/>
+  <!-- Squat artisan mug -->
+  <path d="M130 165 Q125 158 128 150 L125 290 Q122 320 155 328 L245 328 Q278 320 275 290 L272 150 Q275 158 270 165 Z"
+        fill="url(#art-body2)" stroke="#5a8a5a" stroke-width="1.5" filter="url(#shadow-art2)"/>
+  <path d="M130 165 Q125 158 128 150 L125 290 Q122 320 155 328 L245 328 Q278 320 275 290 L272 150 Q275 158 270 165 Z"
+        fill="url(#texture2)"/>
+  <ellipse cx="200" cy="150" rx="75" ry="15" fill="#8fbc8f" stroke="#5a8a5a" stroke-width="1.5"/>
+  <ellipse cx="200" cy="150" rx="75" ry="15" fill="url(#texture2)"/>
+  <!-- Thick handle -->
+  <path d="M275 190 Q330 190 335 240 Q335 290 275 290"
+        fill="none" stroke="#5a8a5a" stroke-width="2"/>
+  <path d="M275 190 Q315 190 318 240 Q318 290 275 290"
+        fill="#7aad7a" stroke="#5a8a5a" stroke-width="1.5"/>
+  <!-- Decorative dots -->
+  <circle cx="160" cy="220" r="3" fill="rgba(255,255,240,0.3)"/>
+  <circle cx="180" cy="215" r="2.5" fill="rgba(255,255,240,0.25)"/>
+  <circle cx="200" cy="213" r="3" fill="rgba(255,255,240,0.3)"/>
+  <circle cx="220" cy="215" r="2.5" fill="rgba(255,255,240,0.25)"/>
+  <circle cx="240" cy="220" r="3" fill="rgba(255,255,240,0.3)"/>
+  <text x="200" y="275" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#f5f5dc" font-weight="bold">Artesanal</text>
+</svg>

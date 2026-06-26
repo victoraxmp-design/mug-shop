@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="magic-body2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f23"/>
+      <stop offset="100%" stop-color="#1a1a3e"/>
+    </linearGradient>
+    <radialGradient id="heat-glow2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.25"/>
+      <stop offset="60%" stop-color="#00d4ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow-m2" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="340" rx="100" ry="14" fill="rgba(0,0,0,0.08)"/>
+  <!-- Different shape mug -->
+  <path d="M110 170 L105 140 L105 290 Q105 325 145 332 L255 332 Q295 325 295 290 L295 140 L290 170 Z"
+        fill="url(#magic-body2)" stroke="#333" stroke-width="1.5" filter="url(#shadow-m2)"/>
+  <ellipse cx="200" cy="140" rx="95" ry="16" fill="#0f0f23" stroke="#444" stroke-width="1.5"/>
+  <!-- Different heat pattern - circles/dots -->
+  <g opacity="0.65">
+    <circle cx="160" cy="210" r="8" fill="#00d4ff" opacity="0.5"/>
+    <circle cx="240" cy="215" r="7" fill="#00d4ff" opacity="0.4"/>
+    <circle cx="200" cy="195" r="6" fill="#00d4ff" opacity="0.45"/>
+    <circle cx="175" cy="240" r="5" fill="#00d4ff" opacity="0.3"/>
+    <circle cx="225" cy="245" r="5" fill="#00d4ff" opacity="0.3"/>
+    <line x1="150" y1="195" x2="170" y2="215" stroke="#00d4ff" stroke-width="1.5" opacity="0.3"/>
+    <line x1="250" y1="200" x2="230" y2="220" stroke="#00d4ff" stroke-width="1.5" opacity="0.3"/>
+  </g>
+  <path d="M110 170 L105 140 L105 290 Q105 325 145 332 L255 332 Q295 325 295 290 L295 140 L290 170 Z"
+        fill="url(#heat-glow2)" opacity="0.4"/>
+  <!-- Handle -->
+  <path d="M295 200 Q345 200 345 250 Q345 300 295 300"
+        fill="none" stroke="#444" stroke-width="1.5"/>
+  <path d="M295 200 Q325 200 328 250 Q328 300 295 300"
+        fill="#0f0f23" stroke="#444" stroke-width="1.5"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#00d4ff" font-weight="bold">Mug</text>
+  <text x="200" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#7fdbff">Mágico</text>
+</svg>

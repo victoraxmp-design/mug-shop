@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="art-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4a574"/>
+      <stop offset="50%" stop-color="#c49464"/>
+      <stop offset="100%" stop-color="#b88454"/>
+    </linearGradient>
+    <!-- Texture pattern for artisan look -->
+    <pattern id="texture" patternUnits="userSpaceOnUse" width="6" height="6">
+      <rect width="6" height="6" fill="transparent"/>
+      <circle cx="1" cy="1" r="0.5" fill="rgba(0,0,0,0.05)"/>
+      <circle cx="4" cy="4" r="0.4" fill="rgba(0,0,0,0.04)"/>
+      <circle cx="2" cy="5" r="0.3" fill="rgba(255,255,255,0.06)"/>
+    </pattern>
+    <filter id="shadow-art" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="3" dy="5" stdDeviation="7" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="345" rx="100" ry="15" fill="rgba(0,0,0,0.1)"/>
+  <!-- Slightly uneven artisan body shape -->
+  <path d="M120 155 Q115 148 118 140 L115 290 Q112 325 150 335 L250 335 Q288 325 285 290 L282 140 Q285 148 280 155 Z"
+        fill="url(#art-body)" stroke="#a07050" stroke-width="1.5" filter="url(#shadow-art)"/>
+  <path d="M120 155 Q115 148 118 140 L115 290 Q112 325 150 335 L250 335 Q288 325 285 290 L282 140 Q285 148 280 155 Z"
+        fill="url(#texture)"/>
+  <!-- Rim -->
+  <ellipse cx="200" cy="140" rx="80" ry="16" fill="#d4a574" stroke="#a07050" stroke-width="1.5"/>
+  <ellipse cx="200" cy="140" rx="80" ry="16" fill="url(#texture)"/>
+  <!-- Handle -->
+  <path d="M285 185 Q340 185 340 240 Q340 295 285 295"
+        fill="none" stroke="#a07050" stroke-width="2"/>
+  <path d="M285 185 Q320 185 322 240 Q322 295 285 295"
+        fill="#c49464" stroke="#a07050" stroke-width="1.5"/>
+  <!-- Decorative band -->
+  <path d="M128 230 Q200 240 272 230" fill="none" stroke="#a07050" stroke-width="1" opacity="0.4"/>
+  <path d="M126 238 Q200 248 274 238" fill="none" stroke="#a07050" stroke-width="1" opacity="0.4"/>
+  <!-- Text -->
+  <text x="200" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#5a3a2a" font-weight="bold">Artesanal</text>
+</svg>

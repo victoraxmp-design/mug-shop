@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="ceramic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f5f5"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8e8e8"/>
+    </linearGradient>
+    <filter id="drop-shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="3" dy="5" stdDeviation="7" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="340" rx="100" ry="14" fill="rgba(0,0,0,0.08)"/>
+  <!-- Mug body angled -->
+  <g transform="rotate(-8 200 240)">
+    <path d="M125 160 L120 140 L120 280 Q120 320 155 330 L245 330 Q280 320 280 280 L280 140 L275 160 Z"
+          fill="url(#ceramic)" stroke="#ccc" stroke-width="1.5" filter="url(#drop-shadow)"/>
+    <ellipse cx="200" cy="140" rx="80" ry="18" fill="rgba(255,255,255,0.5)"/>
+    <ellipse cx="200" cy="140" rx="80" ry="18" fill="none" stroke="#ccc" stroke-width="1.5"/>
+    <path d="M280 190 Q330 190 330 240 Q330 290 280 290"
+          fill="none" stroke="#ccc" stroke-width="1.5"/>
+    <path d="M280 190 Q310 190 315 240 Q315 290 280 290"
+          fill="url(#ceramic)" stroke="#ccc" stroke-width="1.5"/>
+    <text x="200" y="245" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#444" font-weight="bold">Mug</text>
+    <text x="200" y="270" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#666">Clásico</text>
+  </g>
+</svg>

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "mug-001",
+    "name": "Mug Clásico",
+    "slug": "mug-clasico",
+    "description": "El mug tradicional de cerámica, perfecto para tu café matutino. Personalízalo con texto, tu logo o el diseño que quieras.",
+    "basePrice": 12.99,
+    "images": ["/images/mug-clasico.svg", "/images/mug-clasico-2.svg"],
+    "colors": [
+      { "name": "Blanco", "hex": "#FFFFFF" },
+      { "name": "Negro", "hex": "#1a1a1a" },
+      { "name": "Rojo", "hex": "#DC2626" },
+      { "name": "Azul", "hex": "#2563EB" },
+      { "name": "Verde", "hex": "#16A34A" }
+    ],
+    "sizes": [
+      { "name": "Pequeño", "ml": 250, "priceModifier": 0 },
+      { "name": "Mediano", "ml": 330, "priceModifier": 2 },
+      { "name": "Grande", "ml": 450, "priceModifier": 4 }
+    ],
+    "category": "clasicos"
+  },
+  {
+    "id": "mug-002",
+    "name": "Mug Viajero",
+    "slug": "mug-viajero",
+    "description": "Mug térmico con tapa hermética, ideal para llevar tu bebida favorita a todas partes. Personalizable con texto y color.",
+    "basePrice": 18.99,
+    "images": ["/images/mug-viajero.svg", "/images/mug-viajero-2.svg"],
+    "colors": [
+      { "name": "Acero", "hex": "#9CA3AF" },
+      { "name": "Negro", "hex": "#1a1a1a" },
+      { "name": "Azul", "hex": "#1D4ED8" },
+      { "name": "Verde", "hex": "#059669" }
+    ],
+    "sizes": [
+      { "name": "Mediano", "ml": 350, "priceModifier": 0 },
+      { "name": "Grande", "ml": 500, "priceModifier": 3 }
+    ],
+    "category": "viajeros"
+  },
+  {
+    "id": "mug-003",
+    "name": "Mug Mágico",
+    "slug": "mug-magico",
+    "description": "Mug que revela una imagen oculta al contacto con el calor. Sorprende a tus clientes o amigos con un diseño que aparece mágicamente.",
+    "basePrice": 24.99,
+    "images": ["/images/mug-magico.svg", "/images/mug-magico-2.svg"],
+    "colors": [
+      { "name": "Blanco", "hex": "#FFFFFF" },
+      { "name": "Negro", "hex": "#1a1a1a" }
+    ],
+    "sizes": [
+      { "name": "Único", "ml": 330, "priceModifier": 0 }
+    ],
+    "category": "especiales"
+  },
+  {
+    "id": "mug-004",
+    "name": "Mug Doble Pared",
+    "slug": "mug-doble-pared",
+    "description": "Mug de vidrio borosilicato con doble pared. Tu bebida se ve flotando mientras se mantiene caliente por más tiempo.",
+    "basePrice": 22.99,
+    "images": ["/images/mug-doble.svg", "/images/mug-doble-2.svg"],
+    "colors": [
+      { "name": "Transparente", "hex": "#E5E7EB" },
+      { "name": "Ahumado", "hex": "#6B7280" }
+    ],
+    "sizes": [
+      { "name": "Mediano", "ml": 300, "priceModifier": 0 },
+      { "name": "Grande", "ml": 400, "priceModifier": 3 }
+    ],
+    "category": "especiales"
+  },
+  {
+    "id": "mug-005",
+    "name": "Mug XL",
+    "slug": "mug-xl",
+    "description": "El mug gigante de 600ml para los verdaderos amantes del café. Personalízalo con frases divertidas o tu marca.",
+    "basePrice": 16.99,
+    "images": ["/images/mug-xl.svg", "/images/mug-xl-2.svg"],
+    "colors": [
+      { "name": "Blanco", "hex": "#FFFFFF" },
+      { "name": "Negro", "hex": "#1a1a1a" },
+      { "name": "Rojo", "hex": "#DC2626" },
+      { "name": "Azul", "hex": "#2563EB" }
+    ],
+    "sizes": [
+      { "name": "Único", "ml": 600, "priceModifier": 0 }
+    ],
+    "category": "clasicos"
+  },
+  {
+    "id": "mug-006",
+    "name": "Mug de Cerámica Artesanal",
+    "slug": "mug-artesanal",
+    "description": "Hecho a mano por artesanos locales. Cada pieza es única con terminados especiales para personalización.",
+    "basePrice": 29.99,
+    "images": ["/images/mug-artesanal.svg", "/images/mug-artesanal-2.svg"],
+    "colors": [
+      { "name": "Terracota", "hex": "#C2410C" },
+      { "name": "Natural", "hex": "#FEF3C7" },
+      { "name": "Esmaltado Azul", "hex": "#1E3A5F" }
+    ],
+    "sizes": [
+      { "name": "Único", "ml": 300, "priceModifier": 0 }
+    ],
+    "category": "artesanales"
+  }
+]

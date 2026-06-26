@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="magic-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <radialGradient id="heat-glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#ff6b35" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#ff6b35" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#ff6b35" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow-m" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="340" rx="100" ry="14" fill="rgba(0,0,0,0.08)"/>
+  <!-- Mug body (dark) -->
+  <path d="M125 160 Q120 155 120 140 L120 280 Q120 320 155 330 L245 330 Q280 320 280 280 L280 140 Q280 155 275 160 Z"
+        fill="url(#magic-body)" stroke="#222" stroke-width="1.5" filter="url(#shadow-m)"/>
+  <ellipse cx="200" cy="140" rx="80" ry="18" fill="#1a1a2e" stroke="#333" stroke-width="1.5"/>
+  <!-- Heat reveal pattern (hearts/stars that would appear with heat) -->
+  <g opacity="0.7">
+    <!-- Star pattern -->
+    <polygon points="200,195 205,210 220,210 208,220 212,235 200,225 188,235 192,220 180,210 195,210"
+             fill="#ff6b35" opacity="0.6"/>
+    <circle cx="170" cy="230" r="6" fill="#ffd166" opacity="0.4"/>
+    <circle cx="230" cy="225" r="5" fill="#ffd166" opacity="0.35"/>
+    <circle cx="175" cy="200" r="4" fill="#06d6a0" opacity="0.3"/>
+    <circle cx="225" cy="200" r="4" fill="#06d6a0" opacity="0.3"/>
+  </g>
+  <!-- Heat glow overlay -->
+  <path d="M125 160 Q120 155 120 140 L120 280 Q120 320 155 330 L245 330 Q280 320 280 280 L280 140 Q280 155 275 160 Z"
+        fill="url(#heat-glow)" opacity="0.5"/>
+  <!-- Mug handle -->
+  <path d="M280 190 Q335 190 335 240 Q335 290 280 290"
+        fill="none" stroke="#333" stroke-width="1.5"/>
+  <path d="M280 190 Q315 190 318 240 Q318 290 280 290"
+        fill="#1a1a2e" stroke="#333" stroke-width="1.5"/>
+  <!-- Text -->
+  <text x="200" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffd166" font-weight="bold">Mug</text>
+  <text x="200" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ff6b35">Mágico</text>
+</svg>

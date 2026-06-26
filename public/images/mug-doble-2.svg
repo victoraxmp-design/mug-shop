@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="glass2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(220,240,255,0.2)"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.08)"/>
+      <stop offset="100%" stop-color="rgba(200,220,250,0.25)"/>
+    </linearGradient>
+    <linearGradient id="glass-inner2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.03)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.01)"/>
+    </linearGradient>
+    <linearGradient id="liquid2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c8a96e" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a8894e" stop-opacity="0.3"/>
+    </linearGradient>
+    <filter id="shadow-g2" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="340" rx="90" ry="12" fill="rgba(0,0,0,0.06)"/>
+  <!-- Taller glass shape -->
+  <path d="M120 160 Q115 155 115 140 L115 295 Q115 325 145 330 L255 330 Q285 325 285 295 L285 140 Q285 155 280 160 Z"
+        fill="url(#glass2)" stroke="rgba(180,200,240,0.45)" stroke-width="1.5" filter="url(#shadow-g2)"/>
+  <ellipse cx="200" cy="140" rx="85" ry="11" fill="rgba(220,240,255,0.12)" stroke="rgba(180,200,240,0.45)" stroke-width="1.5"/>
+  <!-- Inner wall -->
+  <path d="M135 162 L135 295 Q135 315 155 320 L245 320 Q265 315 265 295 L265 162 Z"
+        fill="url(#glass-inner2)" stroke="rgba(180,200,240,0.2)" stroke-width="1"/>
+  <ellipse cx="200" cy="140" rx="65" ry="8" fill="rgba(255,255,255,0.03)" stroke="rgba(180,200,240,0.2)" stroke-width="1"/>
+  <!-- Liquid -->
+  <path d="M135 250 L135 295 Q135 315 155 320 L245 320 Q265 315 265 295 L265 250 Z"
+        fill="url(#liquid2)"/>
+  <!-- Handle -->
+  <path d="M285 195 Q335 195 335 245 Q335 295 285 295"
+        fill="none" stroke="rgba(180,200,240,0.45)" stroke-width="1.5"/>
+  <path d="M285 195 Q315 195 318 245 Q318 295 285 295"
+        fill="rgba(220,240,255,0.15)" stroke="rgba(180,200,240,0.45)" stroke-width="1.5"/>
+  <!-- Shine -->
+  <path d="M128 180 Q130 220 128 260" stroke="rgba(255,255,255,0.25)" stroke-width="2.5" fill="none"/>
+  <path d="M270 180 Q268 210 270 240" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" fill="none"/>
+  <text x="200" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#555" font-weight="bold">Doble</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#777">Pared</text>
+</svg>
